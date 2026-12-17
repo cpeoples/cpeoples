@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Chris Peoples, Security Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#ffffff00"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0969da"/>
+      <stop offset="0.5" stop-color="#8250df"/>
+      <stop offset="1" stop-color="#1a7f37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8250df" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8250df" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d0d7de" stroke-width="1" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="#f6f8fa"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <ellipse cx="980" cy="60" rx="420" ry="260" fill="url(#glow)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect x="0" y="0" width="6" height="320" fill="url(#accent)"/>
+
+  <text x="64" y="132" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#1f2328">Chris Peoples</text>
+  <text x="66" y="178" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="24" font-weight="500" fill="#0969da">Software Engineer III / Security Research</text>
+  <text x="66" y="220" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#636c76">SAST, mobile security, supply-chain, post-quantum, Rust and Python</text>
+
+  <g font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="14">
+    <rect x="64" y="252" width="150" height="30" rx="15" fill="#ffffff" stroke="#d0d7de"/>
+    <circle cx="82" cy="267" r="4" fill="#1a7f37"/>
+    <text x="96" y="272" fill="#1f2328">Augusta, GA</text>
+    <rect x="226" y="252" width="128" height="30" rx="15" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="242" y="272" fill="#1f2328">@Splunk</text>
+  </g>
+</svg>
