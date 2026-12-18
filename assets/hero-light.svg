@@ -7,21 +7,51 @@
       <stop offset="1" stop-color="#1a7f37"/>
     </linearGradient>
     <style>
-      .l1 { clip-path: inset(0 100% 0 0); animation: a1 8s steps(7,end) infinite; }
+      .l1 { clip-path: inset(0 100% 0 0); animation: a1 8s steps(8,end) infinite; }
       .l2 { clip-path: inset(0 100% 0 0); animation: a2 8s steps(13,end) infinite; }
-      .l3 { clip-path: inset(0 100% 0 0); animation: a3 8s steps(40,end) infinite; }
-      .l4 { clip-path: inset(0 100% 0 0); animation: a4 8s steps(13,end) infinite; }
-      .l5 { clip-path: inset(0 100% 0 0); animation: a5 8s steps(60,end) infinite; }
+      .l3 { clip-path: inset(0 100% 0 0); animation: a3 8s steps(41,end) infinite; }
+      .l4 { clip-path: inset(0 100% 0 0); animation: a4 8s steps(15,end) infinite; }
+      .l5 { clip-path: inset(0 100% 0 0); animation: a5 8s steps(66,end) infinite; }
       @keyframes a1 { 0%,2% { clip-path: inset(0 100% 0 0);} 12%,100% { clip-path: inset(0 0 0 0);} }
       @keyframes a2 { 0%,16% { clip-path: inset(0 100% 0 0);} 28%,100% { clip-path: inset(0 0 0 0);} }
       @keyframes a3 { 0%,32% { clip-path: inset(0 100% 0 0);} 48%,100% { clip-path: inset(0 0 0 0);} }
       @keyframes a4 { 0%,54% { clip-path: inset(0 100% 0 0);} 64%,100% { clip-path: inset(0 0 0 0);} }
       @keyframes a5 { 0%,66% { clip-path: inset(0 100% 0 0);} 88%,100% { clip-path: inset(0 0 0 0);} }
-      .cur { animation: blink 1s steps(1) infinite; }
-      @keyframes blink { 0%,50% { opacity: 1;} 51%,100% { opacity: 0;} }
+
+      .c1 { animation: m1 8s steps(8,end) infinite, v1 8s steps(1) infinite; }
+      .c2 { animation: m2 8s steps(13,end) infinite, v2 8s steps(1) infinite; }
+      .c3 { animation: m3 8s steps(41,end) infinite, v3 8s steps(1) infinite; }
+      .c4 { animation: m4 8s steps(15,end) infinite, v4 8s steps(1) infinite; }
+      .c5 { animation: m5 8s steps(66,end) infinite, v5 8s steps(1) infinite; }
+
+      @keyframes m1 { 0%,2% { transform: translateX(0);} 12%,100% { transform: translateX(81.6px);} }
+      @keyframes m2 { 0%,16% { transform: translateX(0);} 28%,100% { transform: translateX(234px);} }
+      @keyframes m3 { 0%,32% { transform: translateX(0);} 48%,100% { transform: translateX(418.2px);} }
+      @keyframes m4 { 0%,54% { transform: translateX(0);} 64%,100% { transform: translateX(153px);} }
+      @keyframes m5 { 0%,66% { transform: translateX(0);} 88%,100% { transform: translateX(594px);} }
+
+      @keyframes v1 { 0% { opacity: 1;} 16% { opacity: 1;} 16.01%,100% { opacity: 0;} }
+      @keyframes v2 { 0%,15.99% { opacity: 0;} 16% { opacity: 1;} 32% { opacity: 1;} 32.01%,100% { opacity: 0;} }
+      @keyframes v3 { 0%,31.99% { opacity: 0;} 32% { opacity: 1;} 54% { opacity: 1;} 54.01%,100% { opacity: 0;} }
+      @keyframes v4 { 0%,53.99% { opacity: 0;} 54% { opacity: 1;} 66% { opacity: 1;} 66.01%,100% { opacity: 0;} }
+      @keyframes v5 { 0%,65.99% { opacity: 0;} 66%,87.99% { opacity: 1;} 88%,100% { opacity: 0;} }
+
+      .c5blink { animation: blinkend 8s steps(1) infinite; }
+      @keyframes blinkend {
+        0%,87.99% { opacity: 0;}
+        88% { opacity: 1;}
+        91% { opacity: 1;}
+        91.01% { opacity: 0;}
+        94% { opacity: 0;}
+        94.01% { opacity: 1;}
+        97% { opacity: 1;}
+        97.01%,100% { opacity: 0;}
+      }
+
       @media (prefers-reduced-motion: reduce) {
         .l1,.l2,.l3,.l4,.l5 { animation: none; clip-path: inset(0 0 0 0); }
-        .cur { animation: none; }
+        .c1,.c2,.c3,.c4,.c5,.c5blink { animation: none; opacity: 0; }
+        .c5 { opacity: 1; transform: translateX(594px); }
       }
     </style>
   </defs>
@@ -38,6 +68,12 @@
     <text class="l3" x="32" y="160" font-size="17" fill="#0969da">Software Engineer III / Security Research</text>
     <text class="l4" x="32" y="208" font-size="17" fill="#1a7f37">$ <tspan fill="#636c76">cat focus.txt</tspan></text>
     <text class="l5" x="32" y="238" font-size="15" fill="#1f2328">SAST, mobile security, supply-chain, post-quantum, Rust and Python</text>
-    <rect class="cur" x="628" y="222" width="10" height="18" fill="#1a7f37"/>
+
+    <rect class="c1" x="32" y="75" width="9" height="16" fill="#1a7f37"/>
+    <rect class="c2" x="32" y="103" width="15" height="28" fill="#1a7f37"/>
+    <rect class="c3" x="32" y="147" width="9" height="16" fill="#1a7f37"/>
+    <rect class="c4" x="32" y="195" width="9" height="16" fill="#1a7f37"/>
+    <rect class="c5" x="32" y="226" width="8" height="14" fill="#1a7f37"/>
+    <rect class="c5blink" x="626" y="226" width="8" height="14" fill="#1a7f37"/>
   </g>
 </svg>
