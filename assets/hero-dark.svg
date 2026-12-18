@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Chris Peoples, Software Engineer III and security researcher">
+  <title>Chris Peoples</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.5" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="894" height="254" rx="14" fill="#0d1117" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="3" y="3" width="894" height="40" rx="14" fill="#161b22"/>
+  <rect x="3" y="27" width="894" height="16" fill="#161b22"/>
+  <circle cx="30" cy="23" r="6" fill="#ff5f56"/>
+  <circle cx="52" cy="23" r="6" fill="#ffbd2e"/>
+  <circle cx="74" cy="23" r="6" fill="#27c93f"/>
+  <text x="450" y="28" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="13" fill="#6e7681">chris@peoples: ~</text>
+  <g font-family="'SF Mono','JetBrains Mono',Consolas,monospace">
+    <text x="32" y="86" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">whoami</tspan></text>
+    <text x="32" y="124" font-size="30" font-weight="700" fill="#f0f6fc">Chris Peoples</text>
+    <text x="32" y="158" font-size="17" fill="#58a6ff">Software Engineer III / Security Research</text>
+    <text x="32" y="206" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">cat focus.txt</tspan></text>
+    <text x="32" y="236" font-size="15" fill="#c9d1d9">SAST, mobile security, supply-chain, post-quantum, Rust and Python</text>
+    <rect x="628" y="222" width="10" height="18" fill="#3fb950"/>
+  </g>
+</svg>

@@ -20,7 +20,7 @@ jobs:
           egress-policy: audit
 
       - name: Generate snake
-        uses: Platane/snk@6c45462e5abeb47ad32b9b24cad56a1c89fe5fa8  # v3.4.0
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b  # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
