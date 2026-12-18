@@ -25,71 +25,68 @@ Software Engineer III at Splunk, formerly security research at NowSecure. I buil
 ### Featured work
 
 <!-- FEATURED:START -->
-<p>
-  <img src="https://www.cursor.com/brand/icon.svg" height="22" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/cursor-chat-recovery">cursor-chat-recovery</a></b>
-</p>
-<p>Recover lost AI chat history in Cursor when you move or rename project folders.</p>
-<p>
-  <img src="https://img.shields.io/badge/Shell-4eaa25?logo=gnubash&logoColor=white" alt="Shell" />
-  <img src="https://img.shields.io/github/stars/cpeoples/cursor-chat-recovery?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/cursor-chat-recovery?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" height="20" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/ansible-security-scanner">ansible-security-scanner</a></b>
-</p>
-<p>SAST for Ansible playbooks, roles, and collections. 1,000+ rules across 30+ categories for RCE, hardcoded credentials, and supply-chain risk. Outputs SARIF, CycloneDX SBOM, and GitLab SAST.</p>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/github/stars/cpeoples/ansible-security-scanner?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/ansible-security-scanner?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust" height="20" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/ai-watermark-detector">ai-watermark-detector</a></b>
-</p>
-<p>AI content detector and watermark checker. Detects AI-generated text (SynthID, KGW, Gumbel, Unigram, SWEET) and verifies C2PA provenance in images, video, audio, and PDFs.</p>
-<p>
-  <img src="https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/github/stars/cpeoples/ai-watermark-detector?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/ai-watermark-detector?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
-
-<p>
-  <img src="https://raw.githubusercontent.com/cpeoples/dvma/main/docs/assets/dvma-icon.svg" height="22" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/dvma">dvma</a></b>
-</p>
-<p>Damn Vulnerable Mobile App. One Flutter codebase that builds real native iOS and Android binaries with 200+ vulnerable modules mapped to OWASP MASVS/MASTG, Mobile Top 10, and CWE.</p>
-<p>
-  <img src="https://img.shields.io/badge/Dart-0175c2?logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/github/stars/cpeoples/dvma?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/dvma?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
-
-<p>
-  <img src="https://raw.githubusercontent.com/cpeoples/shorsighted/main/docs/assets/shorsighted-icon.svg" height="22" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/shorsighted">shorsighted</a></b>
-</p>
-<p>Read-only CLI that finds public endpoints that will break, or are already exposed, as the Web PKI moves to post-quantum cryptography.</p>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/github/stars/cpeoples/shorsighted?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/shorsighted?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
-
-<p>
-  <img src="https://raw.githubusercontent.com/cpeoples/cudabom/main/docs/assets/cudabom-icon.svg" height="22" align="top" alt="" />
-  &nbsp;<b><a href="https://github.com/cpeoples/cudabom">cudabom</a></b>
-</p>
-<p>Evidence-backed CUDA bill of materials. Identifies CUDA components in binaries, archives, and container images, generates CycloneDX SBOM/VEX, and matches known NVIDIA advisories.</p>
-<p>
-  <img src="https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/github/stars/cpeoples/cudabom?logo=github&label=&color=3fb950" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/cpeoples/cudabom?logo=github&label=Forks&color=58a6ff" alt="Forks" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://www.cursor.com/brand/icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/cursor-chat-recovery">cursor-chat-recovery</a></b></p>
+      <p>Recover lost AI chat history in Cursor when you move or rename project folders.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Shell-4eaa25?logo=gnubash&logoColor=white" alt="Shell" />
+        <img src="https://img.shields.io/github/stars/cpeoples/cursor-chat-recovery?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/cursor-chat-recovery?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://skillicons.dev/icons?i=python" height="20" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ansible-security-scanner">ansible-security-scanner</a></b></p>
+      <p>SAST for Ansible playbooks, roles, and collections. 1,000+ rules across 30+ categories for RCE, hardcoded credentials, and supply-chain risk. Outputs SARIF, CycloneDX SBOM, and GitLab SAST.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/github/stars/cpeoples/ansible-security-scanner?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/ansible-security-scanner?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://skillicons.dev/icons?i=rust" height="20" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ai-watermark-detector">ai-watermark-detector</a></b></p>
+      <p>AI content detector and watermark checker. Detects AI-generated text (SynthID, KGW, Gumbel, Unigram, SWEET) and verifies C2PA provenance in images, video, audio, and PDFs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/github/stars/cpeoples/ai-watermark-detector?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/ai-watermark-detector?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://raw.githubusercontent.com/cpeoples/dvma/main/docs/assets/dvma-icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/dvma">dvma</a></b></p>
+      <p>Damn Vulnerable Mobile App. One Flutter codebase that builds real native iOS and Android binaries with 200+ vulnerable modules mapped to OWASP MASVS/MASTG, Mobile Top 10, and CWE.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Dart-0175c2?logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/github/stars/cpeoples/dvma?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/dvma?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://raw.githubusercontent.com/cpeoples/shorsighted/main/docs/assets/shorsighted-icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/shorsighted">shorsighted</a></b></p>
+      <p>Read-only CLI that finds public endpoints that will break, or are already exposed, as the Web PKI moves to post-quantum cryptography.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/github/stars/cpeoples/shorsighted?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/shorsighted?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://raw.githubusercontent.com/cpeoples/cudabom/main/docs/assets/cudabom-icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/cudabom">cudabom</a></b></p>
+      <p>Evidence-backed CUDA bill of materials. Identifies CUDA components in binaries, archives, and container images, generates CycloneDX SBOM/VEX, and matches known NVIDIA advisories.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/github/stars/cpeoples/cudabom?logo=github&label=&color=3fb950" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/cpeoples/cudabom?logo=github&label=Forks&color=58a6ff" alt="Forks" />
+      </p>
+    </td>
+  </tr>
+</table>
 <!-- FEATURED:END -->
 
 <br/>
