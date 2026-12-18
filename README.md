@@ -1,9 +1,11 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="Chris Peoples" width="100%" />
-  </picture>
+  <a href="https://cpeoples.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.vercel.app?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=3FB950&background=0D111700&center=true&vCenter=true&width=820&height=80&cursor=true&lines=%24+whoami;Chris+Peoples;Software+Engineer+III+%2F+Security+Research;SAST+%7C+mobile+security+%7C+supply-chain+%7C+post-quantum" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.vercel.app?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=1A7F37&background=FFFFFF00&center=true&vCenter=true&width=820&height=80&cursor=true&lines=%24+whoami;Chris+Peoples;Software+Engineer+III+%2F+Security+Research;SAST+%7C+mobile+security+%7C+supply-chain+%7C+post-quantum" />
+      <img src="https://readme-typing-svg.vercel.app?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=3FB950&center=true&vCenter=true&width=820&height=80&cursor=true&lines=%24+whoami;Chris+Peoples;Software+Engineer+III+%2F+Security+Research;SAST+%7C+mobile+security+%7C+supply-chain+%7C+post-quantum" alt="Chris Peoples" />
+    </picture>
+  </a>
 </div>
 
 <p align="center">
