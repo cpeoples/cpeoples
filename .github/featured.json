@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "ansible-security-scanner",
+    "icon": "https://skillicons.dev/icons?i=python",
+    "icon_height": 20,
+    "lang_badge": "https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white",
+    "lang_alt": "Python",
+    "desc": "SAST for Ansible playbooks, roles, and collections. 1,000+ rules across 30+ categories for RCE, hardcoded credentials, and supply-chain risk. Outputs SARIF, CycloneDX SBOM, and GitLab SAST."
+  },
+  {
+    "repo": "ai-watermark-detector",
+    "icon": "https://skillicons.dev/icons?i=rust",
+    "icon_height": 20,
+    "lang_badge": "https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white",
+    "lang_alt": "Rust",
+    "desc": "AI content detector and watermark checker. Detects AI-generated text (SynthID, KGW, Gumbel, Unigram, SWEET) and verifies C2PA provenance in images, video, audio, and PDFs."
+  },
+  {
+    "repo": "dvma",
+    "icon": "https://raw.githubusercontent.com/cpeoples/dvma/main/docs/assets/dvma-icon.svg",
+    "icon_height": 22,
+    "lang_badge": "https://img.shields.io/badge/Dart-0175c2?logo=dart&logoColor=white",
+    "lang_alt": "Dart",
+    "desc": "Damn Vulnerable Mobile App. One Flutter codebase that builds real native iOS and Android binaries with 200+ vulnerable modules mapped to OWASP MASVS/MASTG, Mobile Top 10, and CWE."
+  },
+  {
+    "repo": "cudabom",
+    "icon": "https://raw.githubusercontent.com/cpeoples/cudabom/main/docs/assets/cudabom-icon.svg",
+    "icon_height": 22,
+    "lang_badge": "https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white",
+    "lang_alt": "Rust",
+    "desc": "Evidence-backed CUDA bill of materials. Identifies CUDA components in binaries, archives, and container images, generates CycloneDX SBOM/VEX, and matches known NVIDIA advisories."
+  },
+  {
+    "repo": "shorsighted",
+    "icon": "https://raw.githubusercontent.com/cpeoples/shorsighted/main/docs/assets/shorsighted-icon.svg",
+    "icon_height": 22,
+    "lang_badge": "https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white",
+    "lang_alt": "Python",
+    "desc": "Read-only CLI that finds public endpoints that will break, or are already exposed, as the Web PKI moves to post-quantum cryptography."
+  },
+  {
+    "repo": "cursor-chat-recovery",
+    "icon": "https://www.cursor.com/brand/icon.svg",
+    "icon_height": 22,
+    "lang_badge": "https://img.shields.io/badge/Shell-4eaa25?logo=gnubash&logoColor=white",
+    "lang_alt": "Shell",
+    "desc": "Recover lost AI chat history in Cursor when you move or rename project folders."
+  }
+]
