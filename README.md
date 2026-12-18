@@ -88,7 +88,21 @@ Software Engineer III at Splunk, formerly security research at NowSecure. I buil
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,typescript,react,vue,flutter,dart,nodejs,docker,kubernetes,aws,mongodb,linux,bash,git&perline=15" alt="Tech stack" />
+  <a href="https://www.rust-lang.org"><img src="https://skillicons.dev/icons?i=rust" height="48" alt="Rust" /></a>
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" /></a>
+  <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=typescript" height="48" alt="TypeScript" /></a>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" height="48" alt="React" /></a>
+  <a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue" height="48" alt="Vue" /></a>
+  <a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter" height="48" alt="Flutter" /></a>
+  <a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart" /></a>
+  <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" /></a>
+  <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" /></a>
+  <a href="https://kubernetes.io"><img src="https://skillicons.dev/icons?i=kubernetes" height="48" alt="Kubernetes" /></a>
+  <a href="https://aws.amazon.com"><img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS" /></a>
+  <a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" /></a>
+  <a href="https://www.kernel.org"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" /></a>
+  <a href="https://www.gnu.org/software/bash"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash" /></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /></a>
 </p>
 
 <br/>
