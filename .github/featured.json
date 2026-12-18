@@ -1,16 +1,16 @@
 [
   {
     "repo": "ansible-security-scanner",
-    "icon": "https://skillicons.dev/icons?i=python",
-    "icon_height": 20,
+    "icon": "https://raw.githubusercontent.com/cpeoples/ansible-security-scanner/main/docs/assets/ansible-security-scanner-icon.svg",
+    "icon_height": 22,
     "lang_badge": "https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white",
     "lang_alt": "Python",
     "desc": "SAST for Ansible playbooks, roles, and collections. 1,000+ rules across 30+ categories for RCE, hardcoded credentials, and supply-chain risk. Outputs SARIF, CycloneDX SBOM, and GitLab SAST."
   },
   {
     "repo": "ai-watermark-detector",
-    "icon": "https://skillicons.dev/icons?i=rust",
-    "icon_height": 20,
+    "icon": "https://raw.githubusercontent.com/cpeoples/ai-watermark-detector/main/docs/assets/ai-watermark-detector-icon.svg",
+    "icon_height": 22,
     "lang_badge": "https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white",
     "lang_alt": "Rust",
     "desc": "AI content detector and watermark checker. Detects AI-generated text (SynthID, KGW, Gumbel, Unigram, SWEET) and verifies C2PA provenance in images, video, audio, and PDFs."

@@ -37,7 +37,7 @@ Software Engineer III at Splunk, formerly security research at NowSecure. I buil
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><img src="https://skillicons.dev/icons?i=python" height="20" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ansible-security-scanner">ansible-security-scanner</a></b></p>
+      <p><img src="https://raw.githubusercontent.com/cpeoples/ansible-security-scanner/main/docs/assets/ansible-security-scanner-icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ansible-security-scanner">ansible-security-scanner</a></b></p>
       <p>SAST for Ansible playbooks, roles, and collections. 1,000+ rules across 30+ categories for RCE, hardcoded credentials, and supply-chain risk. Outputs SARIF, CycloneDX SBOM, and GitLab SAST.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
@@ -48,7 +48,7 @@ Software Engineer III at Splunk, formerly security research at NowSecure. I buil
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><img src="https://skillicons.dev/icons?i=rust" height="20" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ai-watermark-detector">ai-watermark-detector</a></b></p>
+      <p><img src="https://raw.githubusercontent.com/cpeoples/ai-watermark-detector/main/docs/assets/ai-watermark-detector-icon.svg" height="22" align="top" alt="" /> &nbsp;<b><a href="https://github.com/cpeoples/ai-watermark-detector">ai-watermark-detector</a></b></p>
       <p>AI content detector and watermark checker. Detects AI-generated text (SynthID, KGW, Gumbel, Unigram, SWEET) and verifies C2PA provenance in images, video, audio, and PDFs.</p>
       <p>
         <img src="https://img.shields.io/badge/Rust-f74c00?logo=rust&logoColor=white" alt="Rust" />
