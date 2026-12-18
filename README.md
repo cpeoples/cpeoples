@@ -93,8 +93,8 @@ Software Engineer III at Splunk, formerly security research at NowSecure. I buil
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
-    <img src="./assets/snake.svg" alt="Contribution graph snake" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cpeoples/cpeoples/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cpeoples/cpeoples/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/cpeoples/cpeoples/output/snake.svg" alt="Contribution graph snake" width="100%" />
   </picture>
 </div>

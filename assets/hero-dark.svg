@@ -6,6 +6,24 @@
       <stop offset="0.5" stop-color="#a371f7"/>
       <stop offset="1" stop-color="#3fb950"/>
     </linearGradient>
+    <style>
+      .l1 { clip-path: inset(0 100% 0 0); animation: a1 8s steps(7,end) infinite; }
+      .l2 { clip-path: inset(0 100% 0 0); animation: a2 8s steps(13,end) infinite; }
+      .l3 { clip-path: inset(0 100% 0 0); animation: a3 8s steps(40,end) infinite; }
+      .l4 { clip-path: inset(0 100% 0 0); animation: a4 8s steps(13,end) infinite; }
+      .l5 { clip-path: inset(0 100% 0 0); animation: a5 8s steps(60,end) infinite; }
+      @keyframes a1 { 0%,2% { clip-path: inset(0 100% 0 0);} 12%,100% { clip-path: inset(0 0 0 0);} }
+      @keyframes a2 { 0%,16% { clip-path: inset(0 100% 0 0);} 28%,100% { clip-path: inset(0 0 0 0);} }
+      @keyframes a3 { 0%,32% { clip-path: inset(0 100% 0 0);} 48%,100% { clip-path: inset(0 0 0 0);} }
+      @keyframes a4 { 0%,54% { clip-path: inset(0 100% 0 0);} 64%,100% { clip-path: inset(0 0 0 0);} }
+      @keyframes a5 { 0%,66% { clip-path: inset(0 100% 0 0);} 88%,100% { clip-path: inset(0 0 0 0);} }
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 0%,50% { opacity: 1;} 51%,100% { opacity: 0;} }
+      @media (prefers-reduced-motion: reduce) {
+        .l1,.l2,.l3,.l4,.l5 { animation: none; clip-path: inset(0 0 0 0); }
+        .cur { animation: none; }
+      }
+    </style>
   </defs>
   <rect x="3" y="3" width="894" height="254" rx="14" fill="#0d1117" stroke="url(#edge)" stroke-width="2"/>
   <rect x="3" y="3" width="894" height="40" rx="14" fill="#161b22"/>
@@ -15,11 +33,11 @@
   <circle cx="74" cy="23" r="6" fill="#27c93f"/>
   <text x="450" y="28" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Consolas,monospace" font-size="13" fill="#6e7681">chris@peoples: ~</text>
   <g font-family="'SF Mono','JetBrains Mono',Consolas,monospace">
-    <text x="32" y="86" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">whoami</tspan></text>
-    <text x="32" y="124" font-size="30" font-weight="700" fill="#f0f6fc">Chris Peoples</text>
-    <text x="32" y="158" font-size="17" fill="#58a6ff">Software Engineer III / Security Research</text>
-    <text x="32" y="206" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">cat focus.txt</tspan></text>
-    <text x="32" y="236" font-size="15" fill="#c9d1d9">SAST, mobile security, supply-chain, post-quantum, Rust and Python</text>
-    <rect x="628" y="222" width="10" height="18" fill="#3fb950"/>
+    <text class="l1" x="32" y="88" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">whoami</tspan></text>
+    <text class="l2" x="32" y="126" font-size="30" font-weight="700" fill="#f0f6fc">Chris Peoples</text>
+    <text class="l3" x="32" y="160" font-size="17" fill="#58a6ff">Software Engineer III / Security Research</text>
+    <text class="l4" x="32" y="208" font-size="17" fill="#3fb950">$ <tspan fill="#8b949e">cat focus.txt</tspan></text>
+    <text class="l5" x="32" y="238" font-size="15" fill="#c9d1d9">SAST, mobile security, supply-chain, post-quantum, Rust and Python</text>
+    <rect class="cur" x="628" y="222" width="10" height="18" fill="#3fb950"/>
   </g>
 </svg>
