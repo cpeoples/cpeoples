@@ -33,25 +33,26 @@ def card(item):
         f"https://img.shields.io/github/stars/{OWNER}/{repo}"
         "?logo=github&label=&color=3fb950"
     )
+    forks_badge = (
+        f"https://img.shields.io/github/forks/{OWNER}/{repo}"
+        "?logo=github&label=Forks&color=58a6ff"
+    )
     return (
-        '    <td width="50%" valign="top">\n'
-        f'      <p><img src="{item["icon"]}" height="{item["icon_height"]}" align="top" alt="" /> '
-        f'&nbsp;<b><a href="{url}">{repo}</a></b></p>\n'
-        f'      <p>{item["desc"]}</p>\n'
-        "      <p>\n"
-        f'        <img src="{item["lang_badge"]}" alt="{item["lang_alt"]}" />\n'
-        f'        <img src="{stars_badge}" alt="Stars" />\n'
-        "      </p>\n"
-        "    </td>"
+        "<p>\n"
+        f'  <img src="{item["icon"]}" height="{item["icon_height"]}" align="top" alt="" />\n'
+        f'  &nbsp;<b><a href="{url}">{repo}</a></b>\n'
+        "</p>\n"
+        f"<p>{item['desc']}</p>\n"
+        "<p>\n"
+        f'  <img src="{item["lang_badge"]}" alt="{item["lang_alt"]}" />\n'
+        f'  <img src="{stars_badge}" alt="Stars" />\n'
+        f'  <img src="{forks_badge}" alt="Forks" />\n'
+        "</p>"
     )
 
 
 def table(items):
-    rows = []
-    for i in range(0, len(items), 2):
-        pair = items[i : i + 2]
-        rows.append("  <tr>\n" + "\n".join(card(x) for x in pair) + "\n  </tr>")
-    return "<table>\n" + "\n".join(rows) + "\n</table>"
+    return "\n\n".join(card(x) for x in items)
 
 
 def main():
